@@ -1,6 +1,5 @@
 ---
-title: "EICRs for Schools, Offices and Rentals in Gloucestershire: How Often You Need One and What Gets Flagged"
-metaTitle: "Commercial EICR Gloucestershire: How Often and What Gets Flagged"
+title: "EICR Due? Electrical Testing for Gloucestershire Schools, Offices & Landlords"
 date: 2026-11-28
 category: Guides
 description: "What an EICR is, how often schools, offices and rented homes in Gloucestershire need one, the faults that come up most, and why planned testing costs less than downtime."
