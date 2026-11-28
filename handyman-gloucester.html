@@ -7,12 +7,12 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1a1a1a">
   <link rel="canonical" href="https://mjmaintenance.co.uk/handyman-gloucester/">
-  <meta property="og:title" content="Handyman Gloucester | MN Maintenance and Management">
+  <meta property="og:title" content="Handyman in Gloucester | Odd Jobs, Repairs &amp; TV Mounting">
   <meta property="og:description" content="Reliable handyman in Gloucester for small home repairs, fixture fitting, shelving, furniture assembly and general odd jobs. Contact Matt for a free quote.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mjmaintenance.co.uk/handyman-gloucester/">
   <meta property="og:image" content="https://mjmaintenance.co.uk/images/hero.jpg">
-  <title>Handyman Gloucester | MN Maintenance and Management</title>
+  <title>Handyman in Gloucester | Odd Jobs, Repairs &amp; TV Mounting</title>
   <link rel="icon" href="/images/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -137,7 +137,7 @@
       transform: translateX(3px);
     }
     .hm-card svg { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
-    .hm-card__title { font-size: 0.9rem; font-weight: 600; line-height: 1.4; }
+    .hm-card__title { font-size: 0.9rem; font-weight: 600; line-height: 1.4; margin: 0; }
     .hm-card__desc { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem; line-height: 1.5; }
 
     /* USP section */
@@ -212,7 +212,68 @@
     }
     .hm-review__author { color: var(--text-muted); font-size: 0.9rem; }
 
+    /* Detail content */
+    .hm-detail {
+      background: var(--bg-primary);
+      padding: var(--section-padding);
+    }
+    .hm-detail__inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hm-detail h2 {
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 700;
+      margin: 2.5rem 0 1rem;
+    }
+    .hm-detail h2:first-of-type { margin-top: 0.5rem; }
+    .hm-detail h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 1.75rem 0 0.5rem;
+    }
+    .hm-detail p, .hm-detail li {
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+    .hm-detail p { margin-bottom: 1rem; }
+    .hm-detail ul { margin: 0 0 1rem 1.25rem; }
+    .hm-detail li { margin-bottom: 0.4rem; }
+    .hm-detail a { color: var(--accent); }
+
+    /* Guides */
+    .hm-guides {
+      background: var(--bg-secondary);
+      padding: var(--section-padding);
+    }
+    .hm-guides__header {
+      text-align: center;
+      max-width: 560px;
+      margin: 0 auto 2rem;
+    }
+    .hm-guides__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .hm-guide {
+      display: block;
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 1.5rem 1.25rem;
+      border-top: 3px solid var(--accent);
+      color: inherit;
+      transition: transform 0.2s;
+    }
+    .hm-guide:hover { transform: translateY(-3px); }
+    .hm-guide h3 { font-size: 0.98rem; font-weight: 600; line-height: 1.4; margin: 0 0 0.5rem; }
+    .hm-guide p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.55; margin: 0 0 0.75rem; }
+    .hm-guide span { font-size: 0.85rem; color: var(--accent); font-weight: 600; }
+
     @media (max-width: 1024px) {
+      .hm-guides__grid { grid-template-columns: repeat(2, 1fr); }
       .hm-services__grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 900px) {
@@ -222,6 +283,7 @@
       .hm-services__grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 500px) {
+      .hm-guides__grid { grid-template-columns: 1fr; }
       .hm-trust__inner { gap: 1rem; }
       .hm-services__grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
     }
@@ -246,6 +308,16 @@
         "areaServed": { "@type": "City", "name": "Gloucester" },
         "description": "Reliable handyman services in Gloucester — small home repairs, fixture fitting, shelving, furniture assembly, general odd jobs and more.",
         "url": "https://mjmaintenance.co.uk/handyman-gloucester/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do you take on small jobs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — small jobs are genuinely welcome. We don't have a minimum job size. Whether it's one shelf or a list of ten things around the house, get in touch and we'll sort a quote." } },
+          { "@type": "Question", "name": "What areas of Gloucester do you cover?", "acceptedAnswer": { "@type": "Answer", "text": "We cover Gloucester and the surrounding Gloucestershire area including Quedgeley, Churchdown, Brockworth, Longlevens, Hucclecote, Tuffley and further afield. Not sure if you're covered? Just ask." } },
+          { "@type": "Question", "name": "Can I send photos before getting a quote?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely — WhatsApp is the easiest way. Send a photo of what needs doing and we'll come back with a ballpark before committing to a visit." } },
+          { "@type": "Question", "name": "Do you provide materials?", "acceptedAnswer": { "@type": "Answer", "text": "We can supply materials for most jobs if needed, or fit items you've already bought. Either way works — just let us know when you enquire." } },
+          { "@type": "Question", "name": "How quickly can you come out?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the current schedule, but we try to turn around quotes quickly and book in as soon as possible. Get in touch and we'll give you a realistic timeframe." } }
+        ]
       }
     ]
   }
@@ -341,7 +413,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           <div>
-            <div class="hm-card__title">TV Mounting</div>
+            <h3 class="hm-card__title">TV Mounting</h3>
             <div class="hm-card__desc">Wall-mounted TVs, cable management and bracket fitting</div>
           </div>
         </div>
@@ -349,7 +421,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
           <div>
-            <div class="hm-card__title">Shelving Installation</div>
+            <h3 class="hm-card__title">Shelving Installation</h3>
             <div class="hm-card__desc">Floating shelves, alcove shelving and wall units fitted securely</div>
           </div>
         </div>
@@ -357,7 +429,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           <div>
-            <div class="hm-card__title">Curtain Poles &amp; Blinds</div>
+            <h3 class="hm-card__title">Curtain Poles &amp; Blinds</h3>
             <div class="hm-card__desc">Poles, tracks, Roman blinds and window dressings hung correctly</div>
           </div>
         </div>
@@ -365,7 +437,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           <div>
-            <div class="hm-card__title">Picture &amp; Mirror Hanging</div>
+            <h3 class="hm-card__title">Picture &amp; Mirror Hanging</h3>
             <div class="hm-card__desc">Heavy items hung safely, including large mirrors and artwork</div>
           </div>
         </div>
@@ -373,7 +445,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
           <div>
-            <div class="hm-card__title">Furniture Assembly</div>
+            <h3 class="hm-card__title">Furniture Assembly</h3>
             <div class="hm-card__desc">Flat-pack assembly done properly — IKEA, Wayfair, Dunelm and more</div>
           </div>
         </div>
@@ -381,7 +453,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
           <div>
-            <div class="hm-card__title">Door Adjustments</div>
+            <h3 class="hm-card__title">Door Adjustments</h3>
             <div class="hm-card__desc">Sticking, catching or misaligned doors rehung and adjusted</div>
           </div>
         </div>
@@ -389,7 +461,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M5.34 18.66l-1.41 1.41M20.49 12h-1M4.51 12h-1M19.07 19.07l-1.41-1.41M5.34 5.34L3.93 3.93"/></svg>
           <div>
-            <div class="hm-card__title">Handles &amp; Locks</div>
+            <h3 class="hm-card__title">Handles &amp; Locks</h3>
             <div class="hm-card__desc">Door handles, locks, letterboxes and security fittings replaced</div>
           </div>
         </div>
@@ -397,7 +469,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
           <div>
-            <div class="hm-card__title">Silicone &amp; Sealing</div>
+            <h3 class="hm-card__title">Silicone &amp; Sealing</h3>
             <div class="hm-card__desc">Old silicone removed and replaced in kitchens, baths and showers</div>
           </div>
         </div>
@@ -405,7 +477,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           <div>
-            <div class="hm-card__title">Minor Plumbing</div>
+            <h3 class="hm-card__title">Minor Plumbing</h3>
             <div class="hm-card__desc">Tap washers, toilet seats, shower heads and small plumbing fixes</div>
           </div>
         </div>
@@ -413,7 +485,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
           <div>
-            <div class="hm-card__title">Small Carpentry</div>
+            <h3 class="hm-card__title">Small Carpentry</h3>
             <div class="hm-card__desc">Skirting boards, architrave, small joinery and wood repairs</div>
           </div>
         </div>
@@ -421,7 +493,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           <div>
-            <div class="hm-card__title">Garden &amp; Outdoor</div>
+            <h3 class="hm-card__title">Garden &amp; Outdoor</h3>
             <div class="hm-card__desc">Fencing, gates, garden tidying and basic outdoor maintenance</div>
           </div>
         </div>
@@ -429,7 +501,7 @@
         <div class="hm-card">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
           <div>
-            <div class="hm-card__title">General Odd Jobs</div>
+            <h3 class="hm-card__title">General Odd Jobs</h3>
             <div class="hm-card__desc">Whatever needs doing around the home — just ask</div>
           </div>
         </div>
@@ -456,6 +528,77 @@
             <li>Free quotations — call, WhatsApp or use the form below</li>
           </ul>
         </div>
+      </div>
+    </section>
+
+    <!-- Detail content -->
+    <section class="hm-detail">
+      <div class="hm-detail__inner">
+        <span class="section-label">Handyman jobs in detail</span>
+        <h2>Popular Handyman Jobs Around Gloucester Homes</h2>
+        <p>Most of the calls we get are for jobs that are quick for someone with the right tools and experience, but a real headache if you try them yourself. Here's what we do most often, and what we look out for.</p>
+
+        <h3>TV mounting and cable tidying</h3>
+        <p>Getting a TV on the wall is mostly about knowing what you're fixing into. Plasterboard stud walls, solid brick in a Victorian terrace and blockwork in a newer estate home all need different fixings. We find the studs or check the masonry, keep clear of hidden cables and pipes, get the bracket level and hide the wires where we can. Read more in our guide to <a href="/blog/tv-wall-mounting-gloucester/">mounting a TV safely in Gloucester</a>.</p>
+
+        <h3>Shelves, curtain poles, blinds and mirrors</h3>
+        <p>Shelves that sag or pull out of the wall are nearly always down to the wrong fixing, not the shelf. Alcove shelving, floating shelves, heavy mirrors and curtain poles across wide bay windows all need fixings sized for the load and the wall. See <a href="/blog/putting-up-shelves-gloucester-handyman/">how to put up shelves that actually hold</a>.</p>
+
+        <h3>Flat-pack furniture assembly</h3>
+        <p>Wardrobes, beds, desks, chests of drawers and garden furniture, built square and level, and anchored to the wall where tall units need it. That last bit matters in homes with children. Our <a href="/blog/flat-pack-assembly-gloucester/">flat-pack assembly guide</a> covers how to get it right.</p>
+
+        <h3>Doors, handles and locks</h3>
+        <p>Sticking or catching doors, doors that won't latch after a house has settled, worn handles, new locks and letterboxes. Older Gloucester properties move with the seasons, so a door that's fine in summer can bind in winter. Usually a quick fix.</p>
+
+        <h3>Silicone, sealing and small plumbing jobs</h3>
+        <p>Mouldy or failed silicone around baths, showers and worktops, replaced properly so water can't get behind it. We also handle small plumbing jobs like dripping taps, toilet seats and shower heads. Not sure if your job is a handyman job or a plumber job? Our guide on <a href="/blog/handyman-or-plumber-gloucester/">handyman or plumber</a> explains the difference. For anything bigger, our <a href="/plumber-gloucester/">Gloucester plumbing team</a> can take it on.</p>
+
+        <h3>Small carpentry, garden and outdoor jobs</h3>
+        <p>Skirting, architrave, sticking windows, fence panels, gates, sheds and general outdoor repairs. For bigger outdoor projects such as patios or full fencing runs, see our <a href="/landscaping-gloucester/">landscaping page</a>.</p>
+
+        <h2>Got a To-Do List? Book It as One Visit</h2>
+        <p>The best value way to use a handyman is to save up the small jobs and get them done in one go. Write a list of everything that's been bugging you, like the shelf, the dripping tap, the door that sticks and the picture that never got hung, then send it over with a few photos. We'll price the whole list before we start, so you know where you stand.</p>
+        <ul>
+          <li><strong>Send photos on WhatsApp</strong> to <a href="https://wa.me/447969359683">07969 359683</a> for a quick idea of cost</li>
+          <li><strong>Get a clear price</strong> for the full list before any work begins</li>
+          <li><strong>One visit</strong>, with the tools and fixings to finish the jobs properly</li>
+        </ul>
+
+        <h2>When It's More Than a Handyman Job</h2>
+        <p>Because we're a full maintenance company and not a one-man handyman service, a small job that turns out to be bigger doesn't leave you stuck. If the shelf reveals damp plaster, or the dripping tap turns out to be a failing valve, we can deal with it ourselves. We also cover <a href="/electrician-gloucester/">electrical work</a>, <a href="/roofing-gloucester/">roofing</a>, and <a href="/bathroom-renovation-gloucester/">bathroom</a> and <a href="/kitchen-fitter-gloucester/">kitchen</a> renovations.</p>
+
+        <h2>Handyman Services for Gloucester Landlords</h2>
+        <p>Landlords use us for repairs between tenancies, snagging lists after an inspection, and the steady stream of small jobs that come with rented homes. If you'd rather hand over the whole thing, we also offer full <a href="/property-management-gloucester/">property management in Gloucester</a>, covering tenant finding, rent collection, inspections and maintenance in one place.</p>
+      </div>
+    </section>
+
+    <!-- Guides -->
+    <section class="hm-guides">
+      <div class="hm-guides__header">
+        <span class="section-label">From our blog</span>
+        <h2 class="section-heading">Handyman Guides</h2>
+      </div>
+      <div class="hm-guides__grid">
+        <a href="/blog/tv-wall-mounting-gloucester/" class="hm-guide">
+          <h3>Mounting a TV: Level, Safe and Cable-Free</h3>
+          <p>Fixings, wall types and keeping clear of hidden cables.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/putting-up-shelves-gloucester-handyman/" class="hm-guide">
+          <h3>Putting Up Shelves That Actually Hold</h3>
+          <p>Why shelves fail and how to fix them so they stay put.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/flat-pack-assembly-gloucester/" class="hm-guide">
+          <h3>Flat-Pack Assembly: Level, Solid and Safe</h3>
+          <p>Getting furniture square, solid and safe to use.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/handyman-or-plumber-gloucester/" class="hm-guide">
+          <h3>Handyman or Plumber?</h3>
+          <p>Which small plumbing jobs need which trade.</p>
+          <span>Read guide →</span>
+        </a>
       </div>
     </section>
 
