@@ -1,6 +1,7 @@
 ---
 title: "Garden Rooms in Gloucestershire: What to Know Before You Build One"
 date: 2026-11-27
+category: Guides
 description: A Gloucester builder explains planning rules, groundwork,
   insulation and power for a garden room in Gloucestershire, plus the best
   season to build and common pitfalls.
