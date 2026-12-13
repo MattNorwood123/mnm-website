@@ -42,7 +42,7 @@ Some things look simple from the outside and really aren't. Here's where I'll te
 
 That last point matters in a lot of Gloucester homes. In older terraces and solid-wall period properties, the pipework has often been patched by three different people over fifty years, so what starts as "just move the sink" can open up a bigger picture. A room that stays damp usually has a ventilation or waterproofing problem sitting behind it, and no amount of new tiling hides that if the real cause gets ignored.
 
-The good news is you don't have to work out which camp your job falls into on your own. Because we cover both [handyman work](/handyman-gloucester) and full [plumbing in Gloucester](/plumber-gloucester) you ring one number and get the right pair of hands.
+The good news is you don't have to work out which camp your job falls into on your own. Because we cover both [handyman work](/handyman-gloucester/) and full [plumbing in Gloucester](/plumber-gloucester/) you ring one number and get the right pair of hands.
 
 ## Why one point of contact saves you money
 
@@ -84,7 +84,7 @@ Yes. If you've got a running toilet, a dripping tap and some tired sealant, grou
 
 ### Do you handle plumbing as part of a bathroom refit?
 
-We do. If the small fixes keep stacking up, it's sometimes a sign the room's due a proper update, and we cover the full [bathroom renovation](/bathroom-renovation-gloucester) too.
+We do. If the small fixes keep stacking up, it's sometimes a sign the room's due a proper update, and we cover the full [bathroom renovation](/bathroom-renovation-gloucester/) too.
 
 ## The practical takeaway
 

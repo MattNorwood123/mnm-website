@@ -49,7 +49,7 @@ You've really got two options:
 - **Trunking.** A plastic channel over the plaster that hides the cables. Quick, reversible, and fine if you're renting or don't fancy chasing into the wall.
 - **Cables inside the wall.** Cleaner finish, with the leads fed behind the plaster and brought out at a socket near the TV and another by the media unit.
 
-Here's the honest answer on that second option. Running a mains cable inside the wall or moving a socket is electrical work, and it should be done properly by someone qualified, not bodged with an extension lead buried behind plaster. If you want a new power point positioned neatly behind the screen, that's a job for an [electrician in Gloucester](https://mjmaintenance.co.uk/electrician-gloucester) rather than a weekend fix. We handle both sides, with the socket done by our qualified electrician, so the mount and the socket get sorted together without you chasing two different trades.
+Here's the honest answer on that second option. Running a mains cable inside the wall or moving a socket is electrical work, and it should be done properly by someone qualified, not bodged with an extension lead buried behind plaster. If you want a new power point positioned neatly behind the screen, that's a job for an [electrician in Gloucester](https://mjmaintenance.co.uk/electrician-gloucester/) rather than a weekend fix. We handle both sides, with the socket done by our qualified electrician, so the mount and the socket get sorted together without you chasing two different trades.
 
 ### Getting it level and at the right height
 
@@ -76,7 +76,7 @@ I'm not going to pretend you need a tradesman for every telly. Plenty of people 
 - You want the cables hidden in the wall or a new socket behind the TV.
 - It's going over a fireplace or anywhere a fall would do real damage.
 
-Mounting a TV is one of the most common jobs on my [handyman service in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester) list, often alongside shelving, mirrors, and the other odd jobs people stack up waiting for one visit. I come and look at the actual wall rather than guessing down the phone, which matters because the wall is the whole job.
+Mounting a TV is one of the most common jobs on my [handyman service in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester/) list, often alongside shelving, mirrors, and the other odd jobs people stack up waiting for one visit. I come and look at the actual wall rather than guessing down the phone, which matters because the wall is the whole job.
 
 **Want it done without the guesswork?** Get in touch for a free, no-obligation quote. I visit every job personally, so you're not handed off to a stranger, and the price I give you is transparent with no hidden extras tacked on at the end.
 

@@ -54,7 +54,7 @@ Here's the honest answer most people don't get told: ticking one box off that li
 
 The only way to know for sure is a proper inspection, and that's where an **EICR (Electrical Installation Condition Report)** comes in. It's a documented test of your wiring that flags what's dangerous, what's worn, and what's fine to leave. Far cheaper than guessing, and far cheaper than a fire.
 
-For City & Guilds 2391 qualified testing and inspection, this is exactly the kind of work I do myself rather than sending a stranger. You can read more on the [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester).
+For City & Guilds 2391 qualified testing and inspection, this is exactly the kind of work I do myself rather than sending a stranger. You can read more on the [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester/).
 
 ### If you're a landlord, this isn't optional
 

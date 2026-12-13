@@ -74,7 +74,7 @@ If you're in a solid-wall period home or an older village property, be a little 
 
 Forcing a seized tap in that situation is how people end up with a proper emergency rather than a tidy fix. These houses reward a careful, experienced hand and the right materials, not a quick wrench and hope. It's the same principle as using lime where lime belongs: respect how the building was built and it behaves.
 
-If it feels stubborn, don't gamble with it. Our [Gloucester plumbing team](https://mjmaintenance.co.uk/plumber-gloucester) handles exactly these fiddly older systems day in, day out, and it's the same trusted team on every job, not a stranger.
+If it feels stubborn, don't gamble with it. Our [Gloucester plumbing team](https://mjmaintenance.co.uk/plumber-gloucester/) handles exactly these fiddly older systems day in, day out, and it's the same trusted team on every job, not a stranger.
 
 ### Thinking of a bigger kitchen change?
 

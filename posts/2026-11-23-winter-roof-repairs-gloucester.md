@@ -55,7 +55,7 @@ If you own one of the older solid-wall or period homes dotted around Gloucester 
 
 On older properties I'll use materials suited to their period, like lime-based mortars where they belong, rather than hard modern mixes that trap moisture and crack the surrounding fabric. Match the wrong material to an old roof and you can accelerate the very damage you're trying to repair. Experienced handling matters here more than anywhere.
 
-**If you'd like a straight answer on your roof, get in touch for a free, no-obligation quote.** I personally visit every site and price every job myself, so you know exactly who's responsible for it. You can see more on my [Gloucester roofing services](/roofing-gloucester) page.
+**If you'd like a straight answer on your roof, get in touch for a free, no-obligation quote.** I personally visit every site and price every job myself, so you know exactly who's responsible for it. You can see more on my [Gloucester roofing services](/roofing-gloucester/) page.
 
 ## How I approach a roof repair
 

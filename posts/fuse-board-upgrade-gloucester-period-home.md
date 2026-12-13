@@ -40,7 +40,7 @@ I don't have a preference for old houses over new, but I'll be honest: older, so
 
 That's why I never quote blind on this. I come and look at the actual board, the actual circuits, and the actual state of the cabling before I tell you what you need. On older Gloucester stock that's the only honest way to do it, because the surprise is usually hiding where nobody's looked for twenty years.
 
-If you want a proper assessment first, an EICR (an electrical condition report) is the sensible starting point. It tells you the real state of your wiring and whether the board is the whole story or just part of it. You can see how we handle testing and board work on our [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester).
+If you want a proper assessment first, an EICR (an electrical condition report) is the sensible starting point. It tells you the real state of your wiring and whether the board is the whole story or just part of it. You can see how we handle testing and board work on our [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester/).
 
 ### Who should do the work
 

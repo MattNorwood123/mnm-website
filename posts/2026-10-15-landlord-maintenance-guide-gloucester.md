@@ -32,7 +32,7 @@ Planned maintenance isn't about spending more. It's about spending at the right 
 
 Some maintenance is a choice. Some of it is the law, and getting it wrong is where landlords land in real trouble. These are the non-negotiables to stay on top of.
 
-**Electrical safety.** As a landlord in England you need an Electrical Installation Condition Report, an EICR, for each rented property. The legal minimum is at least every five years, and sooner if the report says the installation needs checking earlier. We're [City & Guilds 2391 qualified](/electrician-gloucester) for exactly this kind of testing and inspection work, so the report you get is done properly, not rubber-stamped. For the full rundown, read my [landlord's guide to EICRs](/blog/landlord-eicr-guide-gloucester/).
+**Electrical safety.** As a landlord in England you need an Electrical Installation Condition Report, an EICR, for each rented property. The legal minimum is at least every five years, and sooner if the report says the installation needs checking earlier. We're [City & Guilds 2391 qualified](/electrician-gloucester/) for exactly this kind of testing and inspection work, so the report you get is done properly, not rubber-stamped. For the full rundown, read my [landlord's guide to EICRs](/blog/landlord-eicr-guide-gloucester/).
 
 **Gas safety.** If there's gas in the property, that's an annual check by a registered engineer. Keep the certificates.
 
@@ -52,7 +52,7 @@ This is when my phone rings most for roofing and emergency plumbing. Wind lifts 
 
 ### Spring
 
-A good time for the outside jobs. If your rentals have gardens, patios or paths, this is when tenants start using them and when [landscaping and outdoor work](/landscaping-gloucester) is easiest to get done. Tidy outdoor space also helps a property let faster.
+A good time for the outside jobs. If your rentals have gardens, patios or paths, this is when tenants start using them and when [landscaping and outdoor work](/landscaping-gloucester/) is easiest to get done. Tidy outdoor space also helps a property let faster.
 
 ### Summer
 
@@ -78,11 +78,11 @@ Here's the part that genuinely saves landlords time. Running a rental usually me
 
 We cover most of it under one roof, with a regular team of trusted tradespeople:
 
-- [Roofing](/roofing-gloucester) repairs and replacements
-- [Plumbing](/plumber-gloucester) from emergency leaks to full bathroom installs
-- [Electrics](/electrician-gloucester), EICRs, fuse board upgrades and rewires
-- [Handyman and small maintenance tasks](/handyman-gloucester), the kind property managers call about every week
-- [Kitchen](/kitchen-fitter-gloucester) and [bathroom renovations](/bathroom-renovation-gloucester) when it's time to bring a tired property up to standard
+- [Roofing](/roofing-gloucester/) repairs and replacements
+- [Plumbing](/plumber-gloucester/) from emergency leaks to full bathroom installs
+- [Electrics](/electrician-gloucester/), EICRs, fuse board upgrades and rewires
+- [Handyman and small maintenance tasks](/handyman-gloucester/), the kind property managers call about every week
+- [Kitchen](/kitchen-fitter-gloucester/) and [bathroom renovations](/bathroom-renovation-gloucester/) when it's time to bring a tired property up to standard
 
 That means one point of contact, one team that already knows your property, and no separate firms passing the buck between each other. For a landlord with a handful of places, or a property manager running a larger portfolio, that's a lot less admin.
 

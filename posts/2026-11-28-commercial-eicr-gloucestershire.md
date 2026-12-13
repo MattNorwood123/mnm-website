@@ -68,7 +68,7 @@ We cover the full range of commercial and landlord electrical work, which means 
 - Lighting and emergency lighting
 - Fault finding and repairs
 
-Because we are a building and maintenance company as well as an [electrical team in Gloucester](/electrician-gloucester), we also handle [plumbing](/plumber-gloucester), roofing and general building work. For an estates or FM team juggling multiple contractors, having one reliable firm that can sort the wiring, the leak and the roof is a lot less admin.
+Because we are a building and maintenance company as well as an [electrical team in Gloucester](/electrician-gloucester/), we also handle [plumbing](/plumber-gloucester/), roofing and general building work. For an estates or FM team juggling multiple contractors, having one reliable firm that can sort the wiring, the leak and the roof is a lot less admin.
 
 **If an EICR is due, or you want to set up planned maintenance across your buildings, call Matt on 07969 359683 for a no-obligation quote.**
 

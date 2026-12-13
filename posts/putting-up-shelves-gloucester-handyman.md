@@ -58,7 +58,7 @@ Sometimes what you think is a ten-minute shelf turns into something worth doing 
 - **Alcove shelving** either side of a chimney breast is a lovely feature in a Gloucester terrace, but those alcove walls can be an odd mix of brick, old plaster, and whatever a previous owner patched in.
 - **Heavy loads**: a run of shelves for a home gym, a big TV and kit, or kitchen storage carrying full jars and crockery all day.
 
-For any of those, it's worth having someone put eyes on the wall before holes get made. That's the kind of odd job I'm genuinely happy to take on alongside the bigger stuff, and it's part of our [handyman service in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester): shelving, TV mounting, flat-pack assembly, and the general to-do list that's been staring at you for months.
+For any of those, it's worth having someone put eyes on the wall before holes get made. That's the kind of odd job I'm genuinely happy to take on alongside the bigger stuff, and it's part of our [handyman service in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester/): shelving, TV mounting, flat-pack assembly, and the general to-do list that's been staring at you for months.
 
 If you'd rather not gamble with a wall you're unsure about, give me a call or drop a message on WhatsApp for a free, no-obligation quote. I come and look at the actual wall myself rather than sending a stranger, so you get a straight answer about what it needs.
 
@@ -66,7 +66,7 @@ If you'd rather not gamble with a wall you're unsure about, give me a call or dr
 
 A shelf is a small job, but small jobs are where you really see how someone works. I've walked into a fair few homes over the years to finish or fix something another person started badly, usually because they used the wrong fixing or never checked what was behind the wall.
 
-Because we're a family-run local outfit, you're not getting passed around for a bit of shelving. You get one point of contact, a transparent quote with no hidden extras, and someone who's actually on the tools. If while I'm there you mention the dodgy socket near where the shelf is going, that's handy too, because our electrician is City and Guilds 2391 qualified for [electrical testing and inspection](https://mjmaintenance.co.uk/electrician-gloucester) and can flag anything that needs a proper look.
+Because we're a family-run local outfit, you're not getting passed around for a bit of shelving. You get one point of contact, a transparent quote with no hidden extras, and someone who's actually on the tools. If while I'm there you mention the dodgy socket near where the shelf is going, that's handy too, because our electrician is City and Guilds 2391 qualified for [electrical testing and inspection](https://mjmaintenance.co.uk/electrician-gloucester/) and can flag anything that needs a proper look.
 
 ### Common questions
 

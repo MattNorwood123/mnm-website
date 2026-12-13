@@ -125,4 +125,4 @@ Workload shifts through the year, with roofing and emergencies busier after wint
 
 Most kitchen renovations that go over budget don't go wrong because of one big disaster. They go wrong through small mistakes stacking up: a vague quote, hidden wall problems, poor timing, money spent in the wrong places, and too many hands with nobody in charge. Fix those and the whole thing gets calmer and cheaper.
 
-Start by checking what's behind the walls, get a stage-by-stage quote you can actually read, and choose someone who'll tell you the truth about what needs doing. If you're planning a kitchen — or a [bathroom renovation in Gloucester](/bathroom-renovation-gloucester) while you're at it — get in touch and we'll give you an honest steer before you spend a penny.
+Start by checking what's behind the walls, get a stage-by-stage quote you can actually read, and choose someone who'll tell you the truth about what needs doing. If you're planning a kitchen — or a [bathroom renovation in Gloucester](/bathroom-renovation-gloucester/) while you're at it — get in touch and we'll give you an honest steer before you spend a penny.

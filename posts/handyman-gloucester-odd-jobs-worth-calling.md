@@ -31,7 +31,7 @@ Here's where a quick call saves you more than it costs. These are the jobs I get
 
 **Mounting a TV above a fireplace or on a chimney breast.** People underestimate the weight, the cable management, and the heat. Done badly it looks it. Done properly, nobody ever thinks about it again.
 
-**Small plumbing jobs that touch the mains.** Changing a tap, fitting a new shower head, sorting a dripping valve. These sound simple until you turn the water off and discover the old fittings are seized solid. A leak you can't quite stop at 9pm on a Sunday stops being a small job fast. If it's anything beyond the obvious, our [plumbing team in Gloucester](https://mjmaintenance.co.uk/plumber-gloucester) would rather sort it cleanly than un-pick a flooded cupboard later.
+**Small plumbing jobs that touch the mains.** Changing a tap, fitting a new shower head, sorting a dripping valve. These sound simple until you turn the water off and discover the old fittings are seized solid. A leak you can't quite stop at 9pm on a Sunday stops being a small job fast. If it's anything beyond the obvious, our [plumbing team in Gloucester](https://mjmaintenance.co.uk/plumber-gloucester/) would rather sort it cleanly than un-pick a flooded cupboard later.
 
 **Anything involving the fuse board or existing wiring.** Changing a light fitting, adding a socket, or chasing a tripping circuit is not a handyman job, it's electrical work. I'll come back to why that matters below.
 
@@ -47,7 +47,7 @@ That's the sort of thing that looks fine on day one and shows up as a damp patch
 
 If a job involves your wiring, a fuse board, or anything that could trip a circuit, treat it as electrical work rather than a handyman task. I'm City & Guilds 2391 qualified for testing and inspection, so when a socket's warm, a circuit keeps tripping, or you want an extra outlet done properly, that's the safe way to handle it.
 
-If you're a landlord, there's a legal angle too. In England a rented property needs an EICR at least every five years, and we cover that alongside fuse board upgrades and EV charger fitting on our [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester). It's the boring stuff before the pretty stuff, but it's the stuff that keeps people safe.
+If you're a landlord, there's a legal angle too. In England a rented property needs an EICR at least every five years, and we cover that alongside fuse board upgrades and EV charger fitting on our [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester/). It's the boring stuff before the pretty stuff, but it's the stuff that keeps people safe.
 
 ### Why bundle the small jobs together
 
@@ -69,7 +69,7 @@ If you want a straight answer on any job, big or small, call me on **07969 35968
 
 Not all odd-job help is equal. The difference usually comes down to who actually turns up and how they quote. Too many companies send a stranger and then add hidden extras once they're there. I do it the other way round: I turn up myself, look at the job, and give you a transparent price with no surprises bolted on later.
 
-That's the whole point of using a broad, local team. One number covers the shelf today, the leaking tap next month, and the bigger bathroom or kitchen job when you're ready. You can see the full range on our [handyman services in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester) page.
+That's the whole point of using a broad, local team. One number covers the shelf today, the leaking tap next month, and the bigger bathroom or kitchen job when you're ready. You can see the full range on our [handyman services in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester/) page.
 
 ### Common questions
 

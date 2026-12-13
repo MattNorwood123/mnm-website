@@ -39,7 +39,7 @@ Anyone can wave a tester around. Not everyone is qualified to inspect and test t
 
 The difference shows up in the detail. A rushed inspection might miss a borrowed neutral, a dodgy earth, or a consumer unit that's been bodged over the years. Those are exactly the faults that turn into real danger in an occupied property.
 
-If you want to understand more about how we approach testing and electrical work generally, our [Gloucester electrician service page](/electrician-gloucester) covers EICRs, fuse board upgrades and rewires in one place.
+If you want to understand more about how we approach testing and electrical work generally, our [Gloucester electrician service page](/electrician-gloucester/) covers EICRs, fuse board upgrades and rewires in one place.
 
 ## What tends to show up in older Gloucester properties
 
@@ -68,7 +68,7 @@ If you've got a handful of rentals, or more, the admin alone can be a drag. Diff
 
 That last point is the one landlords underestimate. When the same team inspects and carries out any remedial work, there's no finger-pointing, no waiting weeks for a second firm, and no mystery about what was found and fixed. With us, the same qualified electrician does both, so there are no hidden extras bolted on after the fact.
 
-Because we cover far more than electrics, the same trusted team can handle the plumbing, roofing or general [handyman and small maintenance jobs](/handyman-gloucester) that property managers juggle alongside safety checks. One call instead of five.
+Because we cover far more than electrics, the same trusted team can handle the plumbing, roofing or general [handyman and small maintenance jobs](/handyman-gloucester/) that property managers juggle alongside safety checks. One call instead of five.
 
 ## Booking a landlord EICR in Gloucester
 

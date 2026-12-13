@@ -49,7 +49,7 @@ Every house is different, but a rewire usually runs along these lines:
 
 You're not handed off to a stranger halfway through. I quote and manage the job myself, and the same qualified electrician sees it through from start to finish.
 
-If you want a closer look at how we handle testing, fuse board upgrades, EV chargers and rewires, there's more on our [electrician in Gloucester page](/electrician-gloucester).
+If you want a closer look at how we handle testing, fuse board upgrades, EV chargers and rewires, there's more on our [electrician in Gloucester page](/electrician-gloucester/).
 
 ## Rewire or EICR first?
 

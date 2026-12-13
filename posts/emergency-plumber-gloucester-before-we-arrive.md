@@ -67,13 +67,13 @@ If you can't stop the flow, or there's any risk to electrics or the fabric of th
 
 When you do call us, I'll give you an honest answer on the phone about whether it's a right-now job or a tomorrow job. I'm not interested in dragging people out of bed for a call-out that didn't need one.
 
-**Need a hand right now?** Call or WhatsApp me on **07969 359683** for a free, no-obligation quote and a straight answer. I personally handle the job from your first call, so you always know who's responsible. You can see more about what we cover on our [Gloucester plumbing page](https://mjmaintenance.co.uk/plumber-gloucester).
+**Need a hand right now?** Call or WhatsApp me on **07969 359683** for a free, no-obligation quote and a straight answer. I personally handle the job from your first call, so you always know who's responsible. You can see more about what we cover on our [Gloucester plumbing page](https://mjmaintenance.co.uk/plumber-gloucester/).
 
 ### Why the little things prevent the big emergencies
 
 Most of the midnight callouts I go to could have been spotted earlier. A tap that's started dripping, a bit of damp under the sink, a radiator valve weeping slightly. These are the boring warnings before the dramatic failure.
 
-If you've got a few of those niggles building up, it's worth getting them sorted while they're small. Our [handyman and small maintenance service](https://mjmaintenance.co.uk/handyman-gloucester) is built for exactly that kind of list, the odd jobs that quietly keep a house from springing a nasty surprise. Landlords and property managers with small to medium portfolios often use us to stay on top of this across several properties at once.
+If you've got a few of those niggles building up, it's worth getting them sorted while they're small. Our [handyman and small maintenance service](https://mjmaintenance.co.uk/handyman-gloucester/) is built for exactly that kind of list, the odd jobs that quietly keep a house from springing a nasty surprise. Landlords and property managers with small to medium portfolios often use us to stay on top of this across several properties at once.
 
 Because we cover plumbing, electrics, roofing and more, you're not juggling three different trades when a leak turns into a wider repair. One point of contact, transparent quotes, no hidden extras bolted on at the end.
 

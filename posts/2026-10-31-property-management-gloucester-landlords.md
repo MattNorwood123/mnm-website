@@ -38,13 +38,13 @@ This is where we're different from a typical letting agent. Most agents don't do
 
 When a tenant reports a problem to us, we already have trusted tradespeople ready to fix it:
 
-- **[Electrical work and EICRs](https://mjmaintenance.co.uk/electrician-gloucester):** City & Guilds 2391 qualified for testing and inspection, plus fault finding, consumer unit upgrades and remedial work.
-- **[Plumbing](https://mjmaintenance.co.uk/plumber-gloucester):** leaks, taps, toilets, showers and the slow drips that quietly ruin floors.
-- **[Roofing](https://mjmaintenance.co.uk/roofing-gloucester):** slipped slates, leaks, flashing and storm damage.
+- **[Electrical work and EICRs](https://mjmaintenance.co.uk/electrician-gloucester/):** City & Guilds 2391 qualified for testing and inspection, plus fault finding, consumer unit upgrades and remedial work.
+- **[Plumbing](https://mjmaintenance.co.uk/plumber-gloucester/):** leaks, taps, toilets, showers and the slow drips that quietly ruin floors.
+- **[Roofing](https://mjmaintenance.co.uk/roofing-gloucester/):** slipped slates, leaks, flashing and storm damage.
 - **Plastering and damp repairs:** including lime work for older, solid-wall properties.
-- **[Bathroom](https://mjmaintenance.co.uk/bathroom-renovation-gloucester) and [kitchen](https://mjmaintenance.co.uk/kitchen-fitter-gloucester) refurbishments:** refreshes between tenancies or full replacements.
-- **[Handyman jobs](https://mjmaintenance.co.uk/handyman-gloucester):** doors, locks, shelves, blinds and the snagging lists that pile up.
-- **[Air conditioning](https://mjmaintenance.co.uk/air-conditioning-gloucester):** for offices and commercial units.
+- **[Bathroom](https://mjmaintenance.co.uk/bathroom-renovation-gloucester/) and [kitchen](https://mjmaintenance.co.uk/kitchen-fitter-gloucester/) refurbishments:** refreshes between tenancies or full replacements.
+- **[Handyman jobs](https://mjmaintenance.co.uk/handyman-gloucester/):** doors, locks, shelves, blinds and the snagging lists that pile up.
+- **[Air conditioning](https://mjmaintenance.co.uk/air-conditioning-gloucester/):** for offices and commercial units.
 
 **Fewer handovers means faster repairs, happier tenants and fewer void weeks.**
 

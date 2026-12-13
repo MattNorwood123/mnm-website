@@ -80,7 +80,7 @@ Yes. Solid-wall period homes need breathable materials like lime, and the wrong 
 
 ### My home might need a rewire or testing first. Can you check?
 
-We can. We carry out electrical testing and inspection, and you can see what that involves on the [Gloucester electrician page](/electrician-gloucester). Older properties often need the wiring checked before a big renovation anyway.
+We can. We carry out electrical testing and inspection, and you can see what that involves on the [Gloucester electrician page](/electrician-gloucester/). Older properties often need the wiring checked before a big renovation anyway.
 
 ## Practical takeaway
 

@@ -63,7 +63,7 @@ You don't need me for a bedside table. But there are times when getting a trades
 
 That last one is where a single point of contact helps. Because we cover all of it, you can have the flat-pack built, a TV mounted, a shelf put up safely and a dodgy socket looked at in one visit, instead of chasing three different people. If the job involves anything electrical, like mounting a TV near cabling, it's done by our regular, qualified electrician rather than a stranger.
 
-If you'd rather hand the Allen key over, you can see the full range of small jobs we cover on our [handyman services page](https://mjmaintenance.co.uk/handyman-gloucester).
+If you'd rather hand the Allen key over, you can see the full range of small jobs we cover on our [handyman services page](https://mjmaintenance.co.uk/handyman-gloucester/).
 
 ## A word for landlords and property managers
 

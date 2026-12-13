@@ -58,11 +58,11 @@ Here's roughly how a build runs, so there are no surprises:
 4. **First and second fix.** Electrics, lighting, heating, internal walls and finishes.
 5. **Finishing touches.** Flooring, decorating, and tidying the garden back up.
 
-Because we use the same trusted team, you're not dealing with a different stranger every week. Our [landscaping and garden room service in Gloucester](https://mjmaintenance.co.uk/landscaping-gloucester) handles the base, the build and the outside space together, so nobody's pointing fingers when something needs sorting.
+Because we use the same trusted team, you're not dealing with a different stranger every week. Our [landscaping and garden room service in Gloucester](https://mjmaintenance.co.uk/landscaping-gloucester/) handles the base, the build and the outside space together, so nobody's pointing fingers when something needs sorting.
 
 ### Power, heating and going off-grid
 
-A garden room needs power, and that's electrical work I take seriously. We handle the cable run, consumer unit connection and testing properly, through our [Gloucester electrician service](https://mjmaintenance.co.uk/electrician-gloucester). If you're working from it daily, think about heating early rather than as an afterthought. A small, well-insulated room stays warm cheaply.
+A garden room needs power, and that's electrical work I take seriously. We handle the cable run, consumer unit connection and testing properly, through our [Gloucester electrician service](https://mjmaintenance.co.uk/electrician-gloucester/). If you're working from it daily, think about heating early rather than as an afterthought. A small, well-insulated room stays warm cheaply.
 
 Some clients go a step further and tie the room into solar and a home battery. Think of a battery like a rainwater butt: you fill it when power is cheap or free and draw on it later. Many time-of-use tariffs let you charge when electricity is cheapest, often in the small hours, then run things through the pricier evenings. If that's on your radar, it's worth planning the wiring for it from the start.
 

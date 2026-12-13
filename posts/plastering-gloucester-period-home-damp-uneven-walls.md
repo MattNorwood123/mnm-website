@@ -52,7 +52,7 @@ Before you book anyone, ask yourself these:
 3. **Is there a tide mark or white, fluffy salts?** That's moisture moving through the wall and evaporating at the surface, a sign something needs tracing, not just skimming.
 4. **Has anyone slapped cement render or waterproof paint on a solid wall?** On a breathable wall that can trap moisture and make things worse.
 
-If water is coming in from above, that's a roofing or guttering job first. Our [roofing work in Gloucester](https://mjmaintenance.co.uk/roofing-gloucester) and [plumbing repairs](https://mjmaintenance.co.uk/plumber-gloucester) often go hand in hand with plastering for this exact reason. Stop the water, then make good the wall.
+If water is coming in from above, that's a roofing or guttering job first. Our [roofing work in Gloucester](https://mjmaintenance.co.uk/roofing-gloucester/) and [plumbing repairs](https://mjmaintenance.co.uk/plumber-gloucester/) often go hand in hand with plastering for this exact reason. Stop the water, then make good the wall.
 
 Because we cover roofing, plumbing, electrics and plastering, you don't have to project-manage three different tradespeople who each blame the other. I personally come and look at the wall, work out the real cause, and give you a straight, no-hidden-extras quote for the whole job.
 

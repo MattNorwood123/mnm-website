@@ -27,13 +27,13 @@ Some maintenance is about keeping tenants happy. Some of it is about keeping you
 
 ### The non-negotiables
 
-- **Electrical safety.** In England, a rental needs an [Electrical Installation Condition Report](https://mjmaintenance.co.uk/electrician-gloucester) at least every five years, and at change of tenancy if the existing one has lapsed. I'm City & Guilds 2391 qualified for electrical testing and inspection, so I can carry out the EICR, flag what needs sorting, and fix it without bringing in a separate firm.
+- **Electrical safety.** In England, a rental needs an [Electrical Installation Condition Report](https://mjmaintenance.co.uk/electrician-gloucester/) at least every five years, and at change of tenancy if the existing one has lapsed. I'm City & Guilds 2391 qualified for electrical testing and inspection, so I can carry out the EICR, flag what needs sorting, and fix it without bringing in a separate firm.
 - **Fuse board and wiring faults.** That tripping consumer unit a tenant keeps mentioning is worth looking at properly rather than resetting and hoping. Older boards sometimes need upgrading to meet current standards.
 - **Water and heating.** A slow leak behind a cupboard does more quiet damage than a dramatic burst. Catching it early is cheaper than replacing a floor.
 
 ### The ones that protect the building
 
-- **Roof checks.** Gloucester winters find every weak slate and tired bit of mortar. Booking a [roof inspection](https://mjmaintenance.co.uk/roofing-gloucester) in the warmer months is smart, because sealants, mortar and roofing adhesives cure far better in warm, dry conditions than they do in a damp February.
+- **Roof checks.** Gloucester winters find every weak slate and tired bit of mortar. Booking a [roof inspection](https://mjmaintenance.co.uk/roofing-gloucester/) in the warmer months is smart, because sealants, mortar and roofing adhesives cure far better in warm, dry conditions than they do in a damp February.
 - **Damp and plaster.** Especially in older, solid-wall properties, which brings me to a point a lot of people get wrong.
 
 ## Older properties need the right materials, not just any materials
@@ -108,4 +108,4 @@ Always. I visit the property, give you an honest picture, and price it with no h
 
 Good landlord maintenance isn't complicated. It's about staying on top of the safety work, catching small problems before they get expensive, using the right materials for the building, and dealing with one team you can actually rely on instead of a scattered list of trades.
 
-I'm not here for the hard sell. If you've got a [handyman job](https://mjmaintenance.co.uk/handyman-gloucester) that needs doing, an EICR coming due, or a whole portfolio that could do with a steadier pair of hands, give MN Maintenance and Management a call on **07969 359683** or get in touch through the website for a free, no-obligation quote. I'll come and have a proper look myself, and you'll get a straight answer.
+I'm not here for the hard sell. If you've got a [handyman job](https://mjmaintenance.co.uk/handyman-gloucester/) that needs doing, an EICR coming due, or a whole portfolio that could do with a steadier pair of hands, give MN Maintenance and Management a call on **07969 359683** or get in touch through the website for a free, no-obligation quote. I'll come and have a proper look myself, and you'll get a straight answer.
