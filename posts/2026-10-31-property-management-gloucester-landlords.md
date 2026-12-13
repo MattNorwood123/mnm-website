@@ -32,11 +32,11 @@ Our property management service covers the day-to-day running of your rentals:
 - **Tenancy paperwork:** keeping the documents, certificates and compliance in order.
 - **Tenant contact:** tenants have one number to call, and it's ours, not yours.
 
-## Maintenance done in house
+## Maintenance handled by us
 
 This is where we're different from a typical letting agent. Most agents don't do repairs themselves. They pass the job to a contractor, add their time, and wait.
 
-When a tenant reports a problem to us, the people who can fix it are already on the team:
+When a tenant reports a problem to us, we already have trusted tradespeople ready to fix it:
 
 - **[Electrical work and EICRs](https://mjmaintenance.co.uk/electrician-gloucester):** City & Guilds 2391 qualified for testing and inspection, plus fault finding, consumer unit upgrades and remedial work.
 - **[Plumbing](https://mjmaintenance.co.uk/plumber-gloucester):** leaks, taps, toilets, showers and the slow drips that quietly ruin floors.
@@ -85,7 +85,7 @@ The landlords with the quietest phones are the ones who plan ahead:
 
 Before you hand anyone your keys, ask:
 
-- **Who actually does the repairs?** In-house trades mean faster fixes and no contractor mark-up chain.
+- **Who actually does the repairs?** Having trusted trades on hand means faster fixes and one point of contact.
 - **Will the same people look after your properties?** I visit every site myself.
 - **Are they fully insured and qualified** for safety-critical work like electrical testing?
 - **Are their prices transparent**, with no hidden extras?
@@ -95,7 +95,7 @@ Before you hand anyone your keys, ask:
 
 ### Do you offer full property management in Gloucester?
 
-Yes. We offer property management for landlords in Gloucester and across Gloucestershire, including tenant finding, rent collection, inspections and tenancy paperwork, with all maintenance carried out by our own team.
+Yes. We offer property management for landlords in Gloucester and across Gloucestershire, including tenant finding, rent collection, inspections and tenancy paperwork, with all maintenance handled by our trusted local team.
 
 ### Can I just use you for maintenance?
 

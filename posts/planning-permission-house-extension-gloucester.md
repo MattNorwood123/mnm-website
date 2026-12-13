@@ -59,7 +59,7 @@ I'm not going to pretend the rules are simple or that I can quote you an exact m
 
 ### Planning is only step one
 
-Getting the permission question sorted is the start. An extension is a proper project: foundations, drainage, structural openings, roofing, plumbing, electrics and the finish. Having one in-house team across all of that means fewer separate tradespeople to chase and fewer gaps where things get missed.
+Getting the permission question sorted is the start. An extension is a proper project: foundations, drainage, structural openings, roofing, plumbing, electrics and the finish. Having one team across all of that means fewer separate tradespeople to chase and fewer gaps where things get missed.
 
 If your extension is really about a better kitchen or bathroom at the end of it, it's worth planning that early too. A bit of the same thinking applies: our guide on [what to plan before a kitchen renovation](https://mjmaintenance.co.uk/blog/kitchen-renovation-gloucester-plan-and-save) covers where people genuinely save money, and if the project is bathroom-led, the [bathroom renovation planning guide](https://mjmaintenance.co.uk/blog/bathroom-renovation-gloucester-planning-guide) walks through the right order of work. When you're ready to talk about the build itself, the [bathroom renovation page](https://mjmaintenance.co.uk/bathroom-renovation-gloucester) and our wider trade services give you a feel for how we work.
 
@@ -78,7 +78,7 @@ Usually yes. Permitted development rights are often reduced in conservation area
 It's a sensible safeguard. It gives you formal proof that the work was lawful, which is handy if a neighbour queries it or when you sell the property.
 
 **Can you handle the whole extension, not just advise on permission?**
-Yes. From groundwork through roofing, plumbing and electrics to the final finish, it's handled by our own team, with transparent, no-hidden-extras quotes.
+Yes. From groundwork through roofing, plumbing and electrics to the final finish, it's managed by us under one point of contact, with transparent, no-hidden-extras quotes.
 
 ### Practical takeaway
 

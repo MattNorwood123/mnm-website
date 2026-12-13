@@ -48,11 +48,11 @@ Ask yourself these before you commit to a single quote:
 - Does my older house need breathable materials I haven't budgeted for?
 - Am I getting one clear quote, or lots of separate trades I'll have to chase?
 
-That last point matters more than people think. Hire a plumber, an electrician, a plasterer and a roofer separately and you become the project manager, chasing diaries and sorting the gaps between them. Using one in-house team under a single point of contact removes most of that headache.
+That last point matters more than people think. Hire a plumber, an electrician, a plasterer and a roofer separately and you become the project manager, chasing diaries and sorting the gaps between them. Using one team under a single point of contact removes most of that headache.
 
 ## Why I do it differently
 
-Plenty of companies send a subcontractor or a stranger you've never spoken to, then add hidden extras once the work's underway. I don't work that way. I personally visit every site and give a transparent, no-hidden-extras quote, and the work is done by our own in-house team rather than external firms.
+Plenty of companies send a stranger you've never spoken to, then add hidden extras once the work's underway. I don't work that way. I personally visit every site and give a transparent, no-hidden-extras quote, and the work is done by a regular team of trusted tradespeople who work with us job after job.
 
 Our team is ex-military trained, so the discipline and reliability are built in. For the electrical side, we're City & Guilds 2391 qualified for testing and inspection, which matters when you're touching wiring in an older home.
 
@@ -72,7 +72,7 @@ There's no honest single figure, because it depends on the condition of the prop
 
 ### Can you handle the whole project, or just parts of it?
 
-Both. We cover roofing, plumbing, electrics, plastering, landscaping and full kitchen and bathroom renovations in house, so you can hand over the whole thing or just the bits you need.
+Both. We cover roofing, plumbing, electrics, plastering, landscaping and full kitchen and bathroom renovations under one roof, so you can hand over the whole thing or just the bits you need.
 
 ### Do older homes really need special treatment?
 

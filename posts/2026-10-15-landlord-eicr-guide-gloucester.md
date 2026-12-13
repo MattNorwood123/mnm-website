@@ -66,7 +66,7 @@ If you've got a handful of rentals, or more, the admin alone can be a drag. Diff
 3. Can you lay your hands on the certificates quickly if asked?
 4. Is the same person handling the inspection and the remedial work, or are you chasing two separate trades?
 
-That last point is the one landlords underestimate. When the same team inspects and carries out any remedial work, there's no finger-pointing, no waiting weeks for a second firm, and no mystery about what was found and fixed. Our in-house team means no external companies turning up, no subcontractors, and no hidden extras bolted on after the fact.
+That last point is the one landlords underestimate. When the same team inspects and carries out any remedial work, there's no finger-pointing, no waiting weeks for a second firm, and no mystery about what was found and fixed. With us, the same qualified electrician does both, so there are no hidden extras bolted on after the fact.
 
 Because we cover far more than electrics, the same trusted team can handle the plumbing, roofing or general [handyman and small maintenance jobs](/handyman-gloucester) that property managers juggle alongside safety checks. One call instead of five.
 
@@ -103,7 +103,7 @@ An EICR gives a clear picture of the installation's condition, which is useful i
 
 ### Do you only do EICRs, or the remedial work too?
 
-Both. We carry out the inspection and any resulting fuse board upgrades, rewires or repairs with the same in-house team, so you're never left chasing someone else to finish the job.
+Both. We carry out the inspection and any resulting fuse board upgrades, rewires or repairs with the same electrician, so you're never left chasing someone else to finish the job.
 
 ### What if a tenant reports an urgent electrical fault between inspections?
 

@@ -42,13 +42,13 @@ Some things look simple from the outside and really aren't. Here's where I'll te
 
 That last point matters in a lot of Gloucester homes. In older terraces and solid-wall period properties, the pipework has often been patched by three different people over fifty years, so what starts as "just move the sink" can open up a bigger picture. A room that stays damp usually has a ventilation or waterproofing problem sitting behind it, and no amount of new tiling hides that if the real cause gets ignored.
 
-The good news is you don't have to work out which camp your job falls into on your own. Because we cover both [handyman work](/handyman-gloucester) and full [plumbing in Gloucester](/plumber-gloucester) in house, you ring one number and get the right pair of hands, not a subcontractor I've never met.
+The good news is you don't have to work out which camp your job falls into on your own. Because we cover both [handyman work](/handyman-gloucester) and full [plumbing in Gloucester](/plumber-gloucester) you ring one number and get the right pair of hands.
 
 ## Why one point of contact saves you money
 
 Here's something I see go wrong all the time. You book a handyman, he starts the tap swap, finds the isolation valve is seized and the pipe underneath is corroded, and now you're stuck mid-job hunting for a plumber. Two visits, two waits, two lots of faff.
 
-I'd rather you avoided that. I personally visit sites rather than sending a stranger, so when I look at your drip under the sink I can tell you on the spot whether it's a ten-minute washer or a proper repair. If it turns out bigger, the same in-house team carries on. No hidden extras bolted on at the end, no "that's not my department".
+I'd rather you avoided that. I personally visit sites rather than sending a stranger, so when I look at your drip under the sink I can tell you on the spot whether it's a ten-minute washer or a proper repair. If it turns out bigger, we carry on and sort it. No hidden extras bolted on at the end, no "that's not my department".
 
 **If you want a straight answer on your plumbing niggle, call or WhatsApp me on 07969 359683 for a free, no-obligation quote.** I'll tell you honestly whether it's a quick handyman fix or something worth doing properly.
 

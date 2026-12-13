@@ -55,7 +55,7 @@ If you own one of the older solid-wall or period homes dotted around Gloucester 
 
 On older properties I'll use materials suited to their period, like lime-based mortars where they belong, rather than hard modern mixes that trap moisture and crack the surrounding fabric. Match the wrong material to an old roof and you can accelerate the very damage you're trying to repair. Experienced handling matters here more than anywhere.
 
-**If you'd like a straight answer on your roof, get in touch for a free, no-obligation quote.** I personally visit every site rather than sending a subcontractor or a stranger, so the person pricing the job is the person who'll do it. You can see more on my [Gloucester roofing services](/roofing-gloucester) page.
+**If you'd like a straight answer on your roof, get in touch for a free, no-obligation quote.** I personally visit every site and price every job myself, so you know exactly who's responsible for it. You can see more on my [Gloucester roofing services](/roofing-gloucester) page.
 
 ## How I approach a roof repair
 
@@ -64,7 +64,7 @@ Every roof is different, but my process stays simple and transparent.
 1. **A proper look.** I get up and actually inspect it, inside the loft where needed, not just a glance from the ground.
 2. **An honest diagnosis.** I tell you what's urgent, what can wait, and why.
 3. **A clear, no-hidden-extras quote.** You know the price before I start. No surprises bolted on at the end.
-4. **The repair done right.** In-house team, proper materials, tidied up after.
+4. **The repair done right.** Trusted team, proper materials, tidied up after.
 
 We're ex-military trained and fully insured, and that discipline shows up in the small things: turning up when we say, keeping the site tidy, and finishing the job properly. If a leak has already found its way inside and you need plumbing or damp sorted at the same time, that's handled by the same team, so you're not chasing three different trades.
 

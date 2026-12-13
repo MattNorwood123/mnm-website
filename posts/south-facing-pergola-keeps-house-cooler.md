@@ -59,7 +59,7 @@ The sensible approach is usually to deal with the sunlight first and then size a
 
 A pergola works best when it's thought of alongside the rest of the outdoor space. The paving underneath, the drainage, the way it ties into a patio or seating area, and how it frames the view from inside all matter. Done well, it becomes a proper outdoor room that shades the house and gives you somewhere genuinely usable through the warmer months.
 
-This is where having one person oversee the whole thing pays off. When the groundwork, the structure and any planting or electrics are handled together, nothing falls through the gaps between separate contractors. Matt works hands-on across landscaping, patios and garden rooms rather than passing bits to subcontractors, so the pergola sits level, drains properly and does the job it was built for.
+This is where having one person oversee the whole thing pays off. When the groundwork, the structure and any planting or electrics are handled together, nothing falls through the gaps between separate contractors. Matt oversees landscaping, patios and garden rooms from start to finish, so the pergola sits level, drains properly and does the job it was built for.
 
 ## A few common questions
 

@@ -65,7 +65,7 @@ Saving money on a kitchen isn't about buying the cheapest of everything. It's ab
 
 **Do the disruptive jobs together.** If you're already having walls opened up, that's the moment to add a socket you've always wanted or improve the lighting. Doing it later means paying twice for the mess.
 
-**Cut out the middleman.** A lot of what you pay a big national firm goes on office overheads, sales commission and subcontractor markups rather than the actual work. Because I run things hands-on with none of that stacked on top, the same quality often comes in lower. That's not a gimmick, it's just simple maths.
+**Cut out the middleman.** A lot of what you pay a big national firm goes on office overheads, showrooms and sales commission rather than the actual work. Because I run things hands-on with none of that stacked on top, the same quality often comes in lower. That's not a gimmick, it's just simple maths.
 
 ## Plan around the disruption, not around the pretty pictures
 
@@ -105,6 +105,6 @@ Only if you're changing where the sink, hob or appliances live. Keeping them rou
 
 ## The practical takeaway
 
-A kitchen you love comes from planning the boring bits well, not from picking the flashiest tiles. Work out how you really use the room, keep the layout if it serves you, put your money into the surfaces you touch daily, and deal with the hidden stuff while the walls are open. Keep a little back for surprises, especially in older Gloucestershire homes, and use one accountable person rather than a chain of subcontractors.
+A kitchen you love comes from planning the boring bits well, not from picking the flashiest tiles. Work out how you really use the room, keep the layout if it serves you, put your money into the surfaces you touch daily, and deal with the hidden stuff while the walls are open. Keep a little back for surprises, especially in older Gloucestershire homes, and use one accountable person rather than juggling separate trades.
 
 If you're weighing up a kitchen and want an honest opinion on what's worth doing and what isn't, I'm happy to come and take a look and talk it through, with a free quote and no pressure. You can see how I approach room-by-room planning in my [bathroom renovation planning guide](/blog/bathroom-renovation-gloucester-planning-guide/), or [get in touch](/index.html#contact) when you're ready to chat it over.

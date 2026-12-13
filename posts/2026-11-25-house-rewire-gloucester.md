@@ -47,7 +47,7 @@ Every house is different, but a rewire usually runs along these lines:
 5. **Testing and certification.** The system is checked and signed off so you have the paperwork for your records, a future house sale, or your mortgage.
 6. **Making good.** Plastering and tidying up so your rooms are usable again.
 
-Because we're an in-house team, you're not handed off to a stranger halfway through. The person quoting the job is involved in doing it.
+You're not handed off to a stranger halfway through. I quote and manage the job myself, and the same qualified electrician sees it through from start to finish.
 
 If you want a closer look at how we handle testing, fuse board upgrades, EV chargers and rewires, there's more on our [electrician in Gloucester page](/electrician-gloucester).
 

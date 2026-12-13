@@ -63,7 +63,7 @@ With older, solid-wall properties I always treat the detail with respect, right 
 
 If you're redoing a driveway, it's the ideal moment to think ahead. Running a cable and fitting an EV charge point is far tidier done while the ground's open rather than chasing it across finished paving later. We handle that side too, so it's worth reading up on [EV charger installation and electrical work](https://mjmaintenance.co.uk/electrician-gloucester) before the diggers arrive.
 
-**Thinking about a new driveway or patio?** I personally come out to look at the site, talk through the drainage and permissions, and give you a transparent, no-hidden-extras quote. No subcontractors, no strangers turning up, no surprises on the bill. [Get in touch for a free, no-obligation quote](https://mjmaintenance.co.uk/landscaping-gloucester) and I'll tell you honestly what your project needs.
+**Thinking about a new driveway or patio?** I personally come out to look at the site, talk through the drainage and permissions, and give you a transparent, no-hidden-extras quote. One point of contact, no surprises on the bill. [Get in touch for a free, no-obligation quote](https://mjmaintenance.co.uk/landscaping-gloucester) and I'll tell you honestly what your project needs.
 
 ### Common questions
 

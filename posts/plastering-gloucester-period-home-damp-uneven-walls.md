@@ -54,7 +54,7 @@ Before you book anyone, ask yourself these:
 
 If water is coming in from above, that's a roofing or guttering job first. Our [roofing work in Gloucester](https://mjmaintenance.co.uk/roofing-gloucester) and [plumbing repairs](https://mjmaintenance.co.uk/plumber-gloucester) often go hand in hand with plastering for this exact reason. Stop the water, then make good the wall.
 
-Because we're an in-house team covering roofing, plumbing, electrics and plastering, you don't have to project-manage three different tradespeople who each blame the other. I personally come and look at the wall, work out the real cause, and give you a straight, no-hidden-extras quote for the whole job.
+Because we cover roofing, plumbing, electrics and plastering, you don't have to project-manage three different tradespeople who each blame the other. I personally come and look at the wall, work out the real cause, and give you a straight, no-hidden-extras quote for the whole job.
 
 **If you've got a damp or crumbling wall in a Gloucester period home and you're not sure what you're dealing with, get in touch for a free, no-obligation quote.** I'll visit the site myself, not send a stranger, and tell you honestly whether it's a plastering job or a fix-the-cause-first job.
 
@@ -78,7 +78,7 @@ It depends on how wet it got and the time of year, so there's no single answer. 
 Lime work can take more time and skill, so it can cost more up front. On the right wall it saves money overall because you're not redoing a failed modern skim a year later.
 
 **Do you do the damp fix and the plastering together?**
-Yes. With an in-house team we can trace a roof, gutter or plumbing leak, sort it, and make good the wall, all under one point of contact and one transparent quote.
+Yes. With all the trades under one roof we can trace a roof, gutter or plumbing leak, sort it, and make good the wall, all under one point of contact and one transparent quote.
 
 ### The practical takeaway
 

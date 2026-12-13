@@ -76,7 +76,7 @@ These places want proper period-appropriate materials, lime among them, and some
 
 Here's the part that genuinely saves landlords time. Running a rental usually means juggling a roofer, a plumber, an electrician, a handyman and someone for the odd job, all with their own schedules and their own invoices.
 
-We're an in-house team covering most of it under one roof:
+We cover most of it under one roof, with a regular team of trusted tradespeople:
 
 - [Roofing](/roofing-gloucester) repairs and replacements
 - [Plumbing](/plumber-gloucester) from emergency leaks to full bathroom installs
@@ -84,7 +84,7 @@ We're an in-house team covering most of it under one roof:
 - [Handyman and small maintenance tasks](/handyman-gloucester), the kind property managers call about every week
 - [Kitchen](/kitchen-fitter-gloucester) and [bathroom renovations](/bathroom-renovation-gloucester) when it's time to bring a tired property up to standard
 
-That means one point of contact, one team that already knows your property, and no external companies passing the buck between each other. For a landlord with a handful of places, or a property manager running a larger portfolio, that's a lot less admin.
+That means one point of contact, one team that already knows your property, and no separate firms passing the buck between each other. For a landlord with a handful of places, or a property manager running a larger portfolio, that's a lot less admin.
 
 I also personally visit sites rather than sending a stranger you've never spoken to. You get a transparent quote with no hidden extras, so the number I give you is the number you pay.
 
@@ -121,7 +121,7 @@ Both. I work with single-property landlords and with property managers running s
 
 ### Can one team really cover roofing, plumbing and electrics?
 
-Yes. We keep the work in-house across those trades, so you're not hiring and coordinating separate firms. It means less chasing for you and a team that already knows the property.
+Yes. We coordinate all of those trades for you, so you're not hiring and chasing separate firms. It means less chasing for you and a team that already knows the property.
 
 ### What's the best time to book non-urgent work?
 

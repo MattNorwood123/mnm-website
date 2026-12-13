@@ -59,7 +59,7 @@ Booking testing and remedial work in planned slots, over a holiday or a quiet pe
 
 ## What we can do for you
 
-We cover the full range of commercial and landlord electrical work in house, which means one point of contact instead of chasing three different trades:
+We cover the full range of commercial and landlord electrical work, which means one point of contact instead of chasing three different trades:
 
 - Testing and inspection, including EICRs and landlord electrical safety certificates
 - Remedial work to bring a report back to satisfactory

@@ -58,7 +58,7 @@ Here's roughly how a build runs, so there are no surprises:
 4. **First and second fix.** Electrics, lighting, heating, internal walls and finishes.
 5. **Finishing touches.** Flooring, decorating, and tidying the garden back up.
 
-Because we're an in-house team, you're not dealing with a different stranger every week. Our [landscaping and garden room service in Gloucester](https://mjmaintenance.co.uk/landscaping-gloucester) handles the base, the build and the outside space together, so nobody's pointing fingers when something needs sorting.
+Because we use the same trusted team, you're not dealing with a different stranger every week. Our [landscaping and garden room service in Gloucester](https://mjmaintenance.co.uk/landscaping-gloucester) handles the base, the build and the outside space together, so nobody's pointing fingers when something needs sorting.
 
 ### Power, heating and going off-grid
 

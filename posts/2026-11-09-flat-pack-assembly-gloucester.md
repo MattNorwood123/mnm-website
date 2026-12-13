@@ -61,7 +61,7 @@ You don't need me for a bedside table. But there are times when getting a trades
 - **When time matters more than the saving,** like a rental you need turned around between tenants.
 - **When it's part of a bigger job,** say a new wardrobe going in alongside shelving, a TV mounted on the wall, or a room being fitted out.
 
-That last one is where a single point of contact helps. Because we run everything in house, you can have the flat-pack built, a TV mounted, a shelf put up safely and a dodgy socket looked at in one visit, instead of chasing three different people. If the job involves anything electrical, like mounting a TV near cabling, it's done by the same team rather than a stranger.
+That last one is where a single point of contact helps. Because we cover all of it, you can have the flat-pack built, a TV mounted, a shelf put up safely and a dodgy socket looked at in one visit, instead of chasing three different people. If the job involves anything electrical, like mounting a TV near cabling, it's done by our regular, qualified electrician rather than a stranger.
 
 If you'd rather hand the Allen key over, you can see the full range of small jobs we cover on our [handyman services page](https://mjmaintenance.co.uk/handyman-gloucester).
 
@@ -103,7 +103,7 @@ Yes, and I'd strongly recommend it for anything tall. It's a quick job that stop
 
 ### Can you build it as part of a bigger job?
 
-Absolutely. Flat-pack often comes alongside shelving, TV mounting or small repairs, and because it's all one in-house team, we can knock it out in a single visit.
+Absolutely. Flat-pack often comes alongside shelving, TV mounting or small repairs, and because it's all one point of contact, we can knock it out in a single visit.
 
 ## The practical takeaway
 

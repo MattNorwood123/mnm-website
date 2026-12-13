@@ -53,7 +53,7 @@ If you're a landlord, there's a legal angle too. In England a rented property ne
 
 Here's a practical tip that genuinely saves money. If you've got a list of little jobs building up, don't call someone out one at a time. A shelf here, a dripping tap there, a door that won't latch, a curtain pole to hang. Group them.
 
-I'd far rather come round once, work through a sensible list in a single visit, and leave you with the lot ticked off. It's cheaper for you and tidier for everyone. Because our team is all in-house, you're not waiting on three different strangers to turn up on three different days.
+I'd far rather come round once, work through a sensible list in a single visit, and leave you with the lot ticked off. It's cheaper for you and tidier for everyone. Because it's one point of contact, you're not waiting on three different strangers to turn up on three different days.
 
 **Thinking about whether it's a call-out job? Ask yourself these first:**
 
@@ -67,7 +67,7 @@ If you want a straight answer on any job, big or small, call me on **07969 35968
 
 ### What makes a good Gloucester handyman worth the call
 
-Not all odd-job help is equal. The difference usually comes down to who actually turns up and how they quote. Too many companies send a subcontractor or a stranger and then add hidden extras once they're there. I do it the other way round: I turn up myself, look at the job, and give you a transparent price with no surprises bolted on later.
+Not all odd-job help is equal. The difference usually comes down to who actually turns up and how they quote. Too many companies send a stranger and then add hidden extras once they're there. I do it the other way round: I turn up myself, look at the job, and give you a transparent price with no surprises bolted on later.
 
 That's the whole point of using a broad, local team. One number covers the shelf today, the leaking tap next month, and the bigger bathroom or kitchen job when you're ready. You can see the full range on our [handyman services in Gloucester](https://mjmaintenance.co.uk/handyman-gloucester) page.
 

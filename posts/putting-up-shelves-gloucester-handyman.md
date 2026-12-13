@@ -66,7 +66,7 @@ If you'd rather not gamble with a wall you're unsure about, give me a call or dr
 
 A shelf is a small job, but small jobs are where you really see how someone works. I've walked into a fair few homes over the years to finish or fix something another person started badly, usually because they used the wrong fixing or never checked what was behind the wall.
 
-Because we're a family-run local outfit with an in-house team, you're not getting passed down a chain of subcontractors for a bit of shelving. You get one point of contact, a transparent quote with no hidden extras, and someone who's actually on the tools. If while I'm there you mention the dodgy socket near where the shelf is going, that's handy too, because we're City and Guilds 2391 qualified for [electrical testing and inspection](https://mjmaintenance.co.uk/electrician-gloucester) and can flag anything that needs a proper look.
+Because we're a family-run local outfit, you're not getting passed around for a bit of shelving. You get one point of contact, a transparent quote with no hidden extras, and someone who's actually on the tools. If while I'm there you mention the dodgy socket near where the shelf is going, that's handy too, because our electrician is City and Guilds 2391 qualified for [electrical testing and inspection](https://mjmaintenance.co.uk/electrician-gloucester) and can flag anything that needs a proper look.
 
 ### Common questions
 

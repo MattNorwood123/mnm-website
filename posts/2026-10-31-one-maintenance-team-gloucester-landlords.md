@@ -19,7 +19,7 @@ The usual story goes like this. You find a plumber you trust, then you need a sp
 
 Each handover is a chance for something to slip. The plumber blames the tiler, the tiler blames the electrician, and you're stuck in the middle trying to work out who's actually turning up.
 
-**The fix is simpler than people think:** fewer points of contact, more accountability. When one team covers roofing, plumbing, electrics, plastering and the general odd jobs, there's nobody to pass the buck to. We handle it in house, so you're not chasing strangers who've been subcontracted out behind the scenes.
+**The fix is simpler than people think:** fewer points of contact, more accountability. When one team covers roofing, plumbing, electrics, plastering and the general odd jobs, there's nobody to pass the buck to. We manage it all, using the same trusted tradespeople every time, so you're not chasing strangers.
 
 ## The jobs that keep a rental legal and lettable
 
@@ -74,7 +74,7 @@ Whether it's a single commercial unit or a handful of rentals and a shopfront, t
 
 Ask yourself these before you hand anyone a set of keys:
 
-- **Will the same person actually turn up?** I visit every site myself. You're not getting a stranger subcontracted in at the last minute.
+- **Will the same person actually turn up?** I visit every site myself, and the work is done by the same trusted tradespeople every time, not whoever is free that day.
 - **Is the quote transparent?** No hidden extras means the number you agree is the number you pay, barring genuine surprises we discuss with you first.
 - **Are they insured and qualified for the safety-critical work?** We're fully insured, and the electrical inspection work is done to the proper standard.
 - **Can they cover the range?** Roofing, plumbing, electrics, plastering, handyman jobs and full renovations under one roof means fewer calls for you.

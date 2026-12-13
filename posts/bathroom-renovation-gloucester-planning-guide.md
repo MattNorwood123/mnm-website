@@ -35,7 +35,7 @@ A typical sequence looks like this:
 6. **Second fix.** The suite, taps, shower, lights and extractor are connected and tested.
 7. **Finishing.** Sealing, painting, and the small details that make the room feel finished.
 
-When one person oversees this whole run, the stages join up cleanly. When work is split across separate contractors who never speak to each other, that's where gaps appear. Having a hands-on tradesman rather than a chain of subcontractors keeps the sequence tight and accountable.
+When one person oversees this whole run, the stages join up cleanly. When work is split across separate contractors who never speak to each other, that's where gaps appear. Having one person in charge of every trade keeps the sequence tight and accountable.
 
 ## Fixing cold and damp properly
 
@@ -125,4 +125,4 @@ Absolutely. Some of the biggest improvements come from smart layout choices, bet
 
 ## The next step
 
-A good bathroom renovation is really about solving the right problems in the right order, then finishing them with care. If you've got a room in Gloucester or across Gloucestershire that's cold, dated, or just not working the way you need it to, the sensible starting point is a conversation about what's actually wrong and what a realistic fix looks like. MN Maintenance and Management is family-run and hands-on, so you'll be dealing directly with the person doing the work, not passed between a call centre and a subcontractor. Get in touch to talk through your bathroom and the options that suit your space and budget.
+A good bathroom renovation is really about solving the right problems in the right order, then finishing them with care. If you've got a room in Gloucester or across Gloucestershire that's cold, dated, or just not working the way you need it to, the sensible starting point is a conversation about what's actually wrong and what a realistic fix looks like. MN Maintenance and Management is family-run and hands-on, so you'll be dealing directly with Matt, not passed around a call centre. Get in touch to talk through your bathroom and the options that suit your space and budget.
