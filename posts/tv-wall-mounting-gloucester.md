@@ -49,7 +49,7 @@ You've really got two options:
 - **Trunking.** A plastic channel over the plaster that hides the cables. Quick, reversible, and fine if you're renting or don't fancy chasing into the wall.
 - **Cables inside the wall.** Cleaner finish, with the leads fed behind the plaster and brought out at a socket near the TV and another by the media unit.
 
-Here's the honest answer on that second option. Running a mains cable inside the wall or moving a socket is electrical work, and it should be done properly by someone qualified, not bodged with an extension lead buried behind plaster. If you want a new power point positioned neatly behind the screen, that's a job for an [electrician in Gloucester](https://mjmaintenance.co.uk/electrician-gloucester) rather than a weekend fix. We handle both sides in house, so the mount and the socket get sorted together without you chasing two different trades.
+Here's the honest answer on that second option. Running a mains cable inside the wall or moving a socket is electrical work, and it should be done properly by someone qualified, not bodged with an extension lead buried behind plaster. If you want a new power point positioned neatly behind the screen, that's a job for an [electrician in Gloucester](https://mjmaintenance.co.uk/electrician-gloucester) rather than a weekend fix. We handle both sides, with the socket done by our qualified electrician, so the mount and the socket get sorted together without you chasing two different trades.
 
 ### Getting it level and at the right height
 
