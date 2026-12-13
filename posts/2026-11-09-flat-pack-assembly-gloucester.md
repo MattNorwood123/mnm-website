@@ -39,7 +39,7 @@ If you want it level, solid and sitting where it should, that's the difference b
 
 ## How I build flat-pack so it lasts
 
-When I turn up to a job, I don't just rip the boxes open and start. A bit of discipline up front saves the headache later. Our team is ex-military trained, and that habit of checking before charging in genuinely pays off with flat-pack.
+When I turn up to a job, I don't just rip the boxes open and start. A bit of discipline up front saves the headache later. I'm ex-military, and that habit of checking before charging in genuinely pays off with flat-pack.
 
 **My order of play:**
 
