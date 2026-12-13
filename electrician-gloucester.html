@@ -119,7 +119,17 @@
     .elec-review__quote { font-size: 1.1rem; font-style: italic; max-width: 600px; margin: 0 auto 0.75rem; line-height: 1.7; }
     .elec-review__author { color: var(--text-muted); font-size: 0.9rem; }
 
-    @media (max-width: 1024px) { .elec-services__grid { grid-template-columns: repeat(2, 1fr); } }
+    .elec-guides { background: var(--bg-secondary); padding: var(--section-padding); }
+    .elec-guides__header { text-align: center; max-width: 600px; margin: 0 auto 2rem; }
+    .elec-guides__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: var(--max-width); margin: 0 auto; }
+    .elec-guide { display: block; background: var(--bg-card); border-radius: 8px; padding: 1.5rem 1.25rem; border-top: 3px solid var(--accent); color: inherit; transition: transform 0.2s; }
+    .elec-guide:hover { transform: translateY(-3px); }
+    .elec-guide h3 { font-size: 0.98rem; font-weight: 600; line-height: 1.4; margin: 0 0 0.5rem; }
+    .elec-guide p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.55; margin: 0 0 0.75rem; }
+    .elec-guide span { font-size: 0.85rem; color: var(--accent); font-weight: 600; }
+
+    @media (max-width: 1024px) { .elec-services__grid, .elec-guides__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .elec-guides__grid { grid-template-columns: 1fr; } }
     @media (max-width: 900px) {
       .elec-hero__inner { grid-template-columns: 1fr; }
       .elec-hero__image { display: none; }
@@ -151,6 +161,17 @@
         "areaServed": { "@type": "City", "name": "Gloucester" },
         "description": "EICRs, EV charger installation, consumer unit upgrades, full rewires and general domestic electrical work. City & Guilds 2391 qualified.",
         "url": "https://mjmaintenance.co.uk/electrician-gloucester/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do you carry out EICRs in Gloucester?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — we carry out domestic EICRs for landlords, home sales and periodic inspections. The report is issued on the day. If any remedial work is needed, we can complete it ourselves." } },
+          { "@type": "Question", "name": "How often do landlords need an EICR?", "acceptedAnswer": { "@type": "Answer", "text": "Rental properties in England must have their electrical installations inspected at least every five years by a qualified person. This is based on the date of the last inspection, not the start of a new tenancy. A valid report must be provided to tenants and, on request, to the local housing authority." } },
+          { "@type": "Question", "name": "Can you install an EV charger at my Gloucester home?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — we handle the full installation from consumer unit assessment through to the charger on your driveway or garage wall. Installations are Part P notified and we can advise on any applicable grant schemes." } },
+          { "@type": "Question", "name": "Do you replace old fuse boxes?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We replace outdated consumer units with modern boards offering RCD and RCBO protection. Old fuse boxes are commonly flagged as C2 observations on EICR inspections and are worth addressing. We'll tell you whether yours needs changing before we start any work." } },
+          { "@type": "Question", "name": "Do you carry out full house rewires?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — full and partial rewires, including older Gloucester properties with rubber-insulated cables or outdated earthing. Because we also handle plastering, we can make good after the electrical work without you needing a second contractor." } },
+          { "@type": "Question", "name": "Do you handle small electrical jobs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — additional sockets, new lighting circuits, fault-finding, bathroom electrics and general electrical repairs are all part of what we do. Get in touch and we'll give you a free quote." } }
+        ]
       }
     ]
   }
@@ -398,6 +419,46 @@
             <a href="#quote" class="btn btn-primary">Ask About Rewiring</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Electrical guides -->
+    <section class="elec-guides">
+      <div class="elec-guides__header">
+        <span class="section-label">Electrical guides</span>
+        <h2 class="section-heading">Helpful Guides from Our Electrician</h2>
+      </div>
+      <div class="elec-guides__grid">
+        <a href="/blog/ev-charger-installation-gloucester/" class="elec-guide">
+          <h3>EV Charger Installation: What to Know Before You Book</h3>
+          <p>Charging speeds, smart charger rules, grants and what we check before quoting.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/landlord-eicr-guide-gloucester/" class="elec-guide">
+          <h3>Landlord EICRs in Gloucester</h3>
+          <p>What an EICR covers, how to read the C1, C2 and C3 codes, and staying compliant.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/commercial-eicr-gloucestershire/" class="elec-guide">
+          <h3>EICRs for Schools, Offices &amp; Landlords</h3>
+          <p>How often commercial buildings need testing and the faults that come up most.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/house-rewire-gloucester/" class="elec-guide">
+          <h3>Does Your Home Need a Rewire?</h3>
+          <p>The warning signs, what a rewire involves, and when an EICR should come first.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/fuse-board-upgrade-gloucester-period-home/" class="elec-guide">
+          <h3>Old Fuse Board? Signs It's Time to Upgrade</h3>
+          <p>Fuse wire, no RCD, flickering lights: when a consumer unit swap makes sense.</p>
+          <span>Read guide →</span>
+        </a>
+        <a href="/blog/home-battery-storage-savings-gloucester/" class="elec-guide">
+          <h3>How a Home Battery Saves You Money</h3>
+          <p>Storing solar power, cutting evening bills and sizing a battery for your home.</p>
+          <span>Read guide →</span>
+        </a>
       </div>
     </section>
 
