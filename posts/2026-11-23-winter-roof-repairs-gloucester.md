@@ -66,7 +66,7 @@ Every roof is different, but my process stays simple and transparent.
 3. **A clear, no-hidden-extras quote.** You know the price before I start. No surprises bolted on at the end.
 4. **The repair done right.** Trusted team, proper materials, tidied up after.
 
-We're ex-military run and fully insured, and that discipline shows up in the small things: turning up when we say, keeping the site tidy, and finishing the job properly. If a leak has already found its way inside and you need plumbing or damp sorted at the same time, that's handled by the same team, so you're not chasing three different trades.
+We're ex-military led and fully insured, and that discipline shows up in the small things: turning up when we say, keeping the site tidy, and finishing the job properly. If a leak has already found its way inside and you need plumbing or damp sorted at the same time, that's handled by the same team, so you're not chasing three different trades.
 
 ## Common questions
 

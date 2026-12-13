@@ -61,7 +61,7 @@ For landlords, this isn't optional. A rented home in England must have its elect
 
 ## Why homeowners and landlords call us
 
-We're a family-run Gloucester team, ex-military run (REME and RAF) and fully insured, which means low overheads and a straight-talking approach rather than national-company markups. One point of contact covers the lot, so if a rewire turns into new plastering, a bit of handyman snagging or a bathroom that needs finishing, you're not chasing three separate trades.
+We're a family-run Gloucester team, ex-military led (REME and RAF) and fully insured, which means low overheads and a straight-talking approach rather than national-company markups. One point of contact covers the lot, so if a rewire turns into new plastering, a bit of handyman snagging or a bathroom that needs finishing, you're not chasing three separate trades.
 
 Customers often say the thing they value most is the no-nonsense honesty: a solution, a clear price, and work that's neat and tidy when it's done.
 

@@ -54,7 +54,7 @@ That last point matters more than people think. Hire a plumber, an electrician, 
 
 Plenty of companies send a stranger you've never spoken to, then add hidden extras once the work's underway. I don't work that way. I personally visit every site and give a transparent, no-hidden-extras quote, and the work is done by a regular team of trusted tradespeople who work with us job after job.
 
-The business is ex-military run, so the discipline and reliability are built in. For the electrical side, our electrician is City & Guilds 2391 qualified for testing and inspection, which matters when you're touching wiring in an older home.
+The business is ex-military led, so the discipline and reliability are built in. For the electrical side, our electrician is City & Guilds 2391 qualified for testing and inspection, which matters when you're touching wiring in an older home.
 
 **Thinking about a project?** Call me on **07969 359683** for a free, no-obligation quote, or WhatsApp directly. I'll come and look at it myself, honestly tell you what needs doing, and what can wait. You can see how we run a full job on our [house renovation and project management](/house-renovation-gloucester/) page.
 
