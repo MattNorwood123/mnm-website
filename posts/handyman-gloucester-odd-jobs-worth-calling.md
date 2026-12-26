@@ -45,7 +45,7 @@ That's the sort of thing that looks fine on day one and shows up as a damp patch
 
 ### Electrical odd jobs: the one area not to chance
 
-If a job involves your wiring, a fuse board, or anything that could trip a circuit, treat it as electrical work rather than a handyman task. I'm City & Guilds 2391 qualified for testing and inspection, so when a socket's warm, a circuit keeps tripping, or you want an extra outlet done properly, that's the safe way to handle it.
+If a job involves your wiring, a fuse board, or anything that could trip a circuit, treat it as electrical work rather than a handyman task. Our electrician is City & Guilds 2391 qualified for testing and inspection, so when a socket's warm, a circuit keeps tripping, or you want an extra outlet done properly, that's the safe way to handle it.
 
 If you're a landlord, there's a legal angle too. In England a rented property needs an EICR at least every five years, and we cover that alongside fuse board upgrades and EV charger fitting on our [Gloucester electrician page](https://mjmaintenance.co.uk/electrician-gloucester/). It's the boring stuff before the pretty stuff, but it's the stuff that keeps people safe.
 

@@ -53,7 +53,7 @@ If you want a closer look at how we handle testing, fuse board upgrades, EV char
 
 ## Rewire or EICR first?
 
-If you're not sure how bad things are, an EICR (Electrical Installation Condition Report) is the sensible starting point. It's a formal inspection that grades the faults in your system and tells you, in writing, what's dangerous, what's a concern, and what's fine. I'm City and Guilds 2391 qualified for this testing and inspection work, so you get a straight assessment rather than a sales pitch for a rewire you might not need.
+If you're not sure how bad things are, an EICR (Electrical Installation Condition Report) is the sensible starting point. It's a formal inspection that grades the faults in your system and tells you, in writing, what's dangerous, what's a concern, and what's fine. Our electrician is City and Guilds 2391 qualified for this testing and inspection work, so you get a straight assessment rather than a sales pitch for a rewire you might not need.
 
 For landlords, this isn't optional. A rented home in England must have its electrics inspected and tested at least every five years. If an EICR flags serious issues, that's often when a partial or full rewire comes into the conversation.
 

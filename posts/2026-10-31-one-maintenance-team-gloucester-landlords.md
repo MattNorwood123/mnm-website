@@ -27,7 +27,7 @@ Some maintenance is about keeping tenants happy. Some of it is about keeping you
 
 ### The non-negotiables
 
-- **Electrical safety.** In England, a rental needs an [Electrical Installation Condition Report](https://mjmaintenance.co.uk/electrician-gloucester/) at least every five years, and at change of tenancy if the existing one has lapsed. I'm City & Guilds 2391 qualified for electrical testing and inspection, so I can carry out the EICR, flag what needs sorting, and fix it without bringing in a separate firm.
+- **Electrical safety.** In England, a rental needs an [Electrical Installation Condition Report](https://mjmaintenance.co.uk/electrician-gloucester/) at least every five years, and at change of tenancy if the existing one has lapsed. Our electrician is City & Guilds 2391 qualified for electrical testing and inspection, so we can carry out the EICR, flag what needs sorting, and fix it without bringing in a separate firm.
 - **Fuse board and wiring faults.** That tripping consumer unit a tenant keeps mentioning is worth looking at properly rather than resetting and hoping. Older boards sometimes need upgrading to meet current standards.
 - **Water and heating.** A slow leak behind a cupboard does more quiet damage than a dramatic burst. Catching it early is cheaper than replacing a floor.
 

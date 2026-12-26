@@ -32,7 +32,7 @@ Planned maintenance isn't about spending more. It's about spending at the right 
 
 Some maintenance is a choice. Some of it is the law, and getting it wrong is where landlords land in real trouble. These are the non-negotiables to stay on top of.
 
-**Electrical safety.** As a landlord in England you need an Electrical Installation Condition Report, an EICR, for each rented property. The legal minimum is at least every five years, and sooner if the report says the installation needs checking earlier. We're [City & Guilds 2391 qualified](/electrician-gloucester/) for exactly this kind of testing and inspection work, so the report you get is done properly, not rubber-stamped. For the full rundown, read my [landlord's guide to EICRs](/blog/landlord-eicr-guide-gloucester/).
+**Electrical safety.** As a landlord in England you need an Electrical Installation Condition Report, an EICR, for each rented property. The legal minimum is at least every five years, and sooner if the report says the installation needs checking earlier. Our electrician is [City & Guilds 2391 qualified](/electrician-gloucester/) for exactly this kind of testing and inspection work, so the report you get is done properly, not rubber-stamped. For the full rundown, read my [landlord's guide to EICRs](/blog/landlord-eicr-guide-gloucester/).
 
 **Gas safety.** If there's gas in the property, that's an annual check by a registered engineer. Keep the certificates.
 
