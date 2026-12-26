@@ -1,5 +1,6 @@
 ---
 title: "Property Management and Maintenance in Gloucester: One Company for Landlords and Portfolios"
+metaTitle: "Why Landlords Use One Company for Management and Repairs"
 date: 2026-10-31
 category: Guides
 description: "Looking for a property management company in Gloucester that also does the repairs? Tenant finding, rent collection, inspections and every maintenance trade, from one team and one number."
@@ -24,7 +25,7 @@ Whether it's one house in Quedgeley or a portfolio spread across Gloucester, Che
 
 ## Property management in Gloucester
 
-Our property management service covers the day-to-day running of your rentals:
+Our [property management service in Gloucester](https://mjmaintenance.co.uk/property-management-gloucester/) covers the day-to-day running of your rentals:
 
 - **Tenant finding:** marketing the property and finding the right tenant.
 - **Rent collection:** so you're not chasing payments yourself.
