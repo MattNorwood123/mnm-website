@@ -108,7 +108,7 @@ Gloucester and the surrounding areas, including Quedgeley, Churchdown, Brockwort
 
 ### Can you carry out EICRs and the remedial work?
 
-Yes. I'm City & Guilds 2391 qualified for electrical inspection and testing, so the inspection and any follow-up work are done by the same team.
+Yes. Our electrician is City & Guilds 2391 qualified for electrical inspection and testing, so the inspection and any follow-up work are done by the same team.
 
 ### Do you quote before starting work?
 
