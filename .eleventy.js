@@ -11,6 +11,7 @@ module.exports = function (eleventyConfig) {
 
   // Exclude docs and node_modules
   eleventyConfig.ignores.add("docs/**");
+  eleventyConfig.ignores.add("CLAUDE.md");
   eleventyConfig.ignores.add("node_modules/**");
 
   // Blog collection sorted newest first
