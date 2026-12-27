@@ -44,7 +44,7 @@ If you want a proper assessment first, an EICR (an electrical condition report) 
 
 ### Who should do the work
 
-This is not a job for a confident amateur or a general handyman. Fuse board and consumer unit work is notifiable electrical work and needs someone qualified doing it. For the testing and inspection side, I'm City & Guilds 2391 qualified, which is the qualification specifically for electrical inspection and testing.
+This is not a job for a confident amateur or a general handyman. Fuse board and consumer unit work is notifiable electrical work and needs someone qualified doing it. For the testing and inspection side, our electrician is City & Guilds 2391 qualified, which is the qualification specifically for electrical inspection and testing.
 
 We're fully insured, the business is ex-military led, and the electrical work is done by our regular, fully qualified electrician, so no stranger turns up on your doorstep. I personally visit every site and give you a transparent quote with no hidden extras. If the board's fine, I'll tell you it's fine.
 
